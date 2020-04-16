@@ -1,2 +1,2 @@
 Welcome
-![画像の説明](images/amiba.png)
+![画像の説明](images/abstract.gif)
