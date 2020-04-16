@@ -1,1 +1,1 @@
-Welcome to the adding-up wiki!
+Welcome
